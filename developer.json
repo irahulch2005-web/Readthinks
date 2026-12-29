@@ -1,0 +1,19 @@
+{
+  "name": "Rahul Choudhary",
+  "role": "Computer Science engineering student",
+  "location": "Bhilai, Chhattisgarh, India",
+  "github": "https://github.com/irahulch2005-web",
+  "linkedin": "",
+  "instagram": "https://www.instagram.com/readthinks?lqvp=bmE2ZGQ1c3QydDV0",
+  "email": "irahulch2005@gmail.com",
+  "why": "I believe reading should feel like exploring ideas, not fighting distractions.",
+  "philosophy": "I believe technology should make life simpler, give people more control and help them spend time on what truly matters.",
+  "about": "I'm Rahul Choudhary, a Computer Science engineering student who loves exploring technology, philosophy and new ideas.",
+  "projects": [
+    {
+      "name": "Spendly — Smart Expense Tracker",
+      "note": "A full-featured expense tracker built with pure HTML, CSS and JavaScript, with no frameworks.",
+      "url": "https://github.com/irahulch2005-web/Expense-tracker"
+    }
+  ]
+}
